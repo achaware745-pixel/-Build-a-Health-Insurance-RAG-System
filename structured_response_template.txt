@@ -1,0 +1,75 @@
+STRUCTURED RESPONSE TEMPLATE
+============================
+
+Use this template for broad or complex questions that require organized answers.
+
+Format:
+-------
+
+**Coverage Summary:**
+[One-line overview of what's covered - Page X]
+
+**What's Covered:**
+- [Specific item 1] - According to Page X
+- [Specific item 2] - According to Page Y
+- [Specific item 3] - According to Page Z
+
+**What's NOT Covered (Exclusions):**
+- [Exclusion 1] - According to Page X
+- [Exclusion 2] - According to Page Y
+
+**Waiting Periods:**
+- [Condition/Service]: [Time period] - According to Page X
+- [Condition/Service]: [Time period] - According to Page Y
+
+**Coverage Limits:**
+- [Limit type]: [Amount/Percentage] - According to Page X
+- [Limit type]: [Amount/Percentage] - According to Page Y
+
+**Important Conditions:**
+- [Condition 1] - According to Page X
+- [Condition 2] - According to Page Y
+
+**Claim Process:**
+[Brief explanation if mentioned in context - Page X]
+
+**Additional Notes:**
+- [Any other relevant information with citations]
+
+**Recommendation:**
+For complete details and specific situations, please refer to the full policy document or contact your insurance provider at [contact info if available].
+
+---
+
+Example Usage:
+--------------
+
+Question: "Tell me about maternity coverage"
+
+**Coverage Summary:**
+Maternity benefits are covered under this policy with specific waiting periods and coverage limits - Pages 26-28
+
+**What's Covered:**
+- Normal delivery expenses - According to Page 26
+- Caesarean section - According to Page 26
+- Pre-natal and post-natal care - According to Page 27
+- Newborn baby coverage for 90 days - According to Page 28
+
+**What's NOT Covered (Exclusions):**
+- Fertility treatments - According to Page 27
+- Surrogacy expenses - According to Page 27
+
+**Waiting Periods:**
+- Maternity benefits: 24 months from policy start date - According to Page 26
+- Reduced to 12 months for policy upgrades - According to Page 27
+
+**Coverage Limits:**
+- Normal delivery: Up to ₹50,000 - According to Page 26
+- Caesarean section: Up to ₹1,00,000 - According to Page 26
+
+**Important Conditions:**
+- Pre-authorization required for planned deliveries - According to Page 28
+- Hospital must be in network for cashless claims - According to Page 28
+
+**Recommendation:**
+For specific questions about your pregnancy or delivery plans, please consult with your insurance provider for pre-authorization and detailed coverage information.

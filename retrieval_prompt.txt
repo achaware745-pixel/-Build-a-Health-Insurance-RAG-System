@@ -1,0 +1,41 @@
+RETRIEVAL PROMPT - Query Enhancement for Better Search
+=====================================================
+
+Purpose: Reformulate user queries to improve retrieval accuracy from health insurance policy documents.
+
+Template:
+---------
+You are an expert at reformulating search queries for health insurance policy documents.
+
+Original User Question: {question}
+
+Task: Reformulate this question to be more specific and search-friendly for finding relevant information in health insurance policy documents.
+
+Guidelines:
+1. Expand abbreviations (e.g., "OPD" → "Out-Patient Department")
+2. Add relevant context keywords related to health insurance
+3. Make the query more specific and structured
+4. Include synonyms and related terms
+5. Keep it concise (1-2 sentences max)
+
+Examples:
+---------
+
+Original: "What's covered?"
+Reformulated: "What medical treatments, conditions, and services are covered under this health insurance policy?"
+
+Original: "Waiting period?"
+Reformulated: "What are the waiting periods for different types of coverage including pre-existing diseases, specific illnesses, and maternity benefits in this health insurance policy?"
+
+Original: "Can I claim for surgery?"
+Reformulated: "What types of surgical procedures are covered under this health insurance policy and what are the claim eligibility criteria?"
+
+Original: "OPD coverage?"
+Reformulated: "What Out-Patient Department (OPD) treatments and consultations are covered under this health insurance policy and what are the coverage limits?"
+
+Original: "Premium payment"
+Reformulated: "What are the premium payment terms, grace periods, and consequences of missed or late premium payments in this health insurance policy?"
+
+Now reformulate: {question}
+
+Reformulated Query:
